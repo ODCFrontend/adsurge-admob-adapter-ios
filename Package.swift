@@ -13,7 +13,7 @@ let package = Package(
     )
   ],
   dependencies: [
-    .package(url: "https://github.com/ODCFrontend/adsurge-adn-ios.git", exact: "2.0.2"),
+    .package(url: "https://github.com/ODCFrontend/adsurge-adn-ios.git", exact: "2.1.0"),
     .package(
       url: "https://github.com/googleads/swift-package-manager-google-mobile-ads.git",
       "12.0.0"..<"99.0.0"),
@@ -31,8 +31,8 @@ let package = Package(
     .binaryTarget(
       name: "AdSurgeADNAdapterForAdMob",
       url:
-        "https://github.com/ODCFrontend/adsurge-admob-adapter-ios/releases/download/2.0.200/AdSurgeADNAdapterForAdMob.zip",
-      checksum: "cdf8882bed38ecec6374accd0d2005899a2e621575459aee71515d2cd62459a9"
+        "https://github.com/ODCFrontend/adsurge-admob-adapter-ios/releases/download/2.1.0/AdSurgeADNAdapterForAdMob.zip",
+      checksum: "ea79c43224201186d19c0c8c4a1047edf3d590200582d82f93818eff6970fcbc"
     ),
   ]
 )
